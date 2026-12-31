@@ -1,0 +1,4 @@
+/target/
+/client/node_modules/
+/src/main/resources/static/
+.DS_Store
